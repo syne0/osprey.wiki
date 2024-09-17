@@ -9,12 +9,10 @@ You can install Osprey in two ways:
 Osprey requires the following modules be installed. Installing Osprey using the Install-Module command will automatically install the prerequisites. If not, you need to use Install-Module and install the following modules:
 
 * PSFramework (minimum version 1.9.310)
-* PSAppInsights (min. vers. 0.9.6)
 * ExchangeOnlineManagement (min. vers. 3.4.0)
 * Microsoft.Graph.Authentication (min. vers. 2.19.0)
 * Microsoft.Graph.Identity.DirectoryManagement (min. vers. 2.19.0)
 * Microsoft.Graph.Applications (min. vers. 2.19.0)
-* Microsoft.Graph.Authentication (min. vers. 2.19.0)
 * Microsoft.Graph.Users (min. vers. 2.19.0)
 
 ### Module Errors
