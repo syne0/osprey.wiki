@@ -48,17 +48,17 @@ You can also investigate a user with the flag `-UserPrincipalName user@domain.co
 The -UserPrincipalName option can also be used with an additional command to obtain users based on some attribute, such as by going `Start-OspreyUserInvestigation -UserPrincipalName (get-mailbox -Filter {Customattribute1 -eq "C-level"})`. I suggest that you do not scope your filter too wide, though, or you will run into issues.
 
 Once the command is running, here is the information it gathers.
-* get-OspreyUserConfiguration
+* Get-OspreyUserConfiguration
   - Mailbox information and statistics, autoreply and forwarding information
-* get-OspreyUserInboxRule
+* Get-OspreyUserInboxRule
   - Inbox rules, including flagging suspicious inbox rules, hidden inbox rules, and sweep rules
-* get-OspreyUserAuthHistory
+* Get-OspreyUserAuthHistory
   - Uses IP geolocation API key to match authentication activities to City and Country
-* get-OspreyUserEmailActivity
+* Get-OspreyUserEmailActivity
   - Email activity including Update, Delete, and Create records
-* get-OspreyUserMessageTrace
+* Get-OspreyUserMessageTrace
   - Sent mail the last 10 days
-* get-OspreyUserDevices
+* Get-OspreyUserDevices
   - Mobile and Entra registered/joined devices, flags any created during investigation period
-* get-OspreyUserFileAccess
+* Get-OspreyUserFileAccess
   - All files accessed during investigation period, including flagging any files that may be sensitive, sharing and anonymous links as well
