@@ -35,7 +35,3 @@ After connecting to Exchange Online and consenting to the Graph scope, you just 
 You can change the investigation parameters or investigate a different tenant by rerunning `Start-Osprey` and following the prompts.
 
 If your investigations are going into the wrong tenant folder or you are running into issues with the graph commands, you may have not been connected with your intended tenant. This happens if you are investigating different tenants often. Simply rerun Start-Osprey and choose to rerun with another tenant. This will clear all your existing module connections.
-
-Next, you can run `Start-OspreyTenantInvestigation` to gather general information about the tenant.
-
-Then, run `Start-OspreyUserInvestigation` and enter all of the users you wish to investigate.
