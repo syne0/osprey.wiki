@@ -25,7 +25,7 @@ After Osprey is initialized, you can run the above command. It will gather vario
   - Any changes to domains within the tenant
 * Get-OspreyTenantAppsAndConsents
   - Any application consent or registration activity, and any applications within the tenant that are potentially suspicious
-* Get-OspreyTenantLinkusage
+* Get-OspreyTenantLinkUsage
   - Any OneDrive or SharePoint sharing link usage, anonymous link usage, and link usage to potentially sensitive files/information
 * Get-OspreyTenantAdmins
   - Entra and Exchange administrators
